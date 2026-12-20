@@ -1,180 +1,246 @@
-.design {
-  display: flex;
-  justify-content: left;
-  align-items: left;
-  height: 500px;
+/* ===== 常用數值：想微調整體感覺，先改這裡 ===== */
+:root {
+  --side: clamp(20px, 4vw, 64px);  /* 左右留白，會隨螢幕寬度伸縮 */
+  --text: #111111;                 /* 文字顏色 */
+  --button: #6b6b6b;               /* 選單按鈕顏色 */
+  --button-hover: #111111;         /* 滑鼠移到按鈕上的顏色 */
+}
 
-  font-family: monospace;
+/* ===== 基本設定 ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--text);
+  font-family: monospace, "PingFang TC", "Microsoft JhengHei", sans-serif;
   font-size: 16px;
-  position: relative;
-
-  .menu {
-    .about {
-      position: absolute;
-      top: 350px;
-      left: 90%;
-      width: 80px;
-      height: 40px;
-      background-color: rgba(129, 128, 128, 0.8);
-      color: #ffffff;
-      display: block;
-      justify-content: center;
-      align-items: center;
-      opacity: 90;
-      transition: opacity 0.3s ease-in-out;
-
-      &:hover {
-        opacity: 1;
-      }
-    }
-    .works {
-      position: absolute;
-      top: 400px;
-      left: 90%;
-      width: 80px;
-      height: 40px;
-      background-color: rgba(129, 128, 128, 0.8);
-      color: #ffffff;
-      display: block;
-      justify-content: center;
-      align-items: center;
-      opacity: 90;
-      transition: opacity 0.3s ease-in-out;
-
-      &:hover {
-        opacity: 1;
-      }
-    }
-
-    .contact {
-      position: absolute;
-      top: 450px;
-      left: 90%;
-      width: 80px;
-      height: 40px;
-      background-color: rgba(129, 128, 128, 0.8);
-      color: #ffffff;
-      display: block;
-      justify-content: center;
-      align-items: center;
-      opacity: 90;
-      transition: opacity 0.3s ease-in-out;
-
-      &:hover {
-        opacity: 0;
-      }
-    }
-  }
+  line-height: 1.9;
 }
 
-.mid {
-  display: absolute;
-  justify-content: left;
-  align-items: left;
-  height: 1100px;
-
-  .mid_pic {
-    width: 100%;
-    height: 100%;
-    margin: 0px;
-  }
+a:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
 }
 
-.bottom {
-  display: absolute;
-  justify-content: left;
-  align-items: left;
-
-  .bottom_video01 {
-    position: absolute;
-    top: 1600px;
-    left: 3%;
-    height: 1600px;
-  }
-
-  .bottom_intro01 {
-    position: absolute;
-    top: 2010px;
-    left: 3%;
-    margin: 10px;
-    height: 500px;
-  }
-
-  .bottom_video02 {
-    position: absolute;
-    top: 1600px;
-    left: 50%;
-    height: 500px;
-  }
-
-  .bottom_intro02 {
-    position: absolute;
-    top: 2010px;
-    left: 50%;
-    margin: 10px;
-    height: 500px;
-  }
+/* ===== 頁首 ===== */
+.header {
+  display: flex;
+  justify-content: space-between;  /* 標題靠左、選單靠右 */
+  align-items: flex-end;
+  min-height: 260px;               /* 上方留白的高度 */
+  padding: 32px var(--side);
 }
 
+.header h1 {
+  align-self: flex-start;
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menu a {
+  width: 104px;
+  padding: 7px 0;
+  background: var(--button);
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.3s ease-in-out;
+}
+
+.menu a:hover {
+  background: var(--button-hover);
+}
+
+/* ===== 主照片 ===== */
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;                    /* 高度自動，照片不會變形 */
+}
+
+/* ===== 作品區 ===== */
+.works {
+  display: grid;
+  grid-template-columns: 1fr 1fr;  /* 兩欄一樣寬 */
+  gap: 64px var(--side);
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 72px var(--side) 96px;
+}
+
+.work {
+  min-width: 0;
+}
+
+.work video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 640 / 352;         /* 影片原本的比例 */
+  background: #000000;
+}
+
+.intro {
+  max-width: 36em;                 /* 一行不要太長，比較好讀 */
+  margin-top: 24px;
+}
+
+.intro p {
+  margin: 0 0 1.2em;
+}
+
+.intro .plus {
+  margin-bottom: 0.4em;
+}
+
+/* ===== 內頁共用（About、Works、Contact） ===== */
+.header h1 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.menu a[aria-current="page"] {
+  background: var(--button-hover);  /* 目前所在的頁面，按鈕是黑色 */
+}
+
+.page {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px var(--side) 96px;
+}
+
+.page h2 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  line-height: 1.4;
+}
+
+.page img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* About：左邊照片、右邊介紹 */
+.about {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 32px var(--side);
+}
+
+.about .intro {
+  margin-top: 0;
+}
+
+/* Works：一張大照片，下面兩張並排 */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px var(--side);
+}
+
+.gallery .wide {
+  grid-column: 1 / -1;             /* 橫跨兩欄 */
+}
+
+.gallery .intro {
+  margin: 8px 0 24px;
+}
+
+/* Contact */
+.contact {
+  min-height: 420px;
+}
+
+.contact p {
+  margin: 0;
+}
+
+.mail {
+  color: var(--text);
+  font-size: 16px;                 /* 和內文一樣大，想調整就改這個數字 */
+  text-underline-offset: 0.25em;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.mail:hover {
+  opacity: 0.5;
+}
+
+/* ===== 頁尾 ===== */
 .footer {
   display: flex;
-  height: 100px;
-  position: absolute;
-  top: 3000px;
-  left: 80%;
-  filter: grayscale(1);
-  justify-content: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
   align-items: center;
-  #yt {
-    display: flex;
-    position: relative;
-    right: 80px;
-  }
-  #e-mail {
-    display: flex;
-    position: relative;
-    right: 60px;
-  }
-
-  #fb {
-    display: flex;
-    position: relative;
-    right: 40px;
-  }
-
-  #soundcloud {
-    display: flex;
-    position: relative;
-    right: 20px;
-  }
+  gap: 16px;
+  padding: 32px var(--side);
+  border-top: 1px solid #dddddd;
+  font-size: 14px;
 }
 
-.copyright {
+.footer p {
+  margin: 0;
+}
+
+.social {
   display: flex;
-  justify-content: center;
-  position: relative;
-  top: 100%;
-  right: 30px;
+  gap: 12px;
 }
-HTML CSSResult Skip Results Iframe EDIT ON a {
-  text-decoration: none;
+
+.social a {
+  padding: 6px;
+  transition: opacity 0.3s ease-in-out;
 }
-a:link {
-  color: #000;
-  text-decoration: none;
+
+.social a:hover {
+  opacity: 0.5;
 }
-a:visited {
-  text-decoration: none;
-  color: #010101;
-  background-color: red;
+
+.social img {
+  display: block;
+  filter: grayscale(1);
 }
-a:hover {
-  text-decoration: none;
-  background-color: #fafafa;
-  color: rgb(77, 77, 77);
-}
-a:active {
-  text-decoration: none;
-  background-color: gray;
-  color: #fafafa;
+
+/* ===== 手機與窄螢幕：改成上下排列 ===== */
+@media (max-width: 760px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    min-height: 0;
+    padding-block: 24px;
+  }
+
+  .menu {
+    flex-direction: row;
+  }
+
+  .menu a {
+    flex: 1;
+    width: auto;
+  }
+
+  .works {
+    grid-template-columns: 1fr;
+    padding-block: 40px 56px;
+  }
+
+  .about,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .page {
+    padding-block: 16px 56px;
+  }
 }
