@@ -68,6 +68,19 @@ a:focus-visible {
   height: auto;                    /* 高度自動，照片不會變形 */
 }
 
+/* ===== 音樂播放器 ===== */
+.music {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 72px var(--side) 0;
+}
+
+.music iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
 /* ===== 作品區 ===== */
 .works {
   display: grid;
@@ -228,6 +241,10 @@ a:focus-visible {
   .menu a {
     flex: 1;
     width: auto;
+  }
+
+  .music {
+    padding-top: 40px;
   }
 
   .works {
