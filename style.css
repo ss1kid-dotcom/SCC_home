@@ -81,6 +81,11 @@ a:focus-visible {
   border: 0;
 }
 
+/* 電腦顯示橫條播放器，手機顯示大封面播放器 */
+.music-mobile {
+  display: none;
+}
+
 /* ===== 作品區 ===== */
 .works {
   display: grid;
@@ -326,6 +331,14 @@ a:focus-visible {
 
   .music {
     padding-top: 40px;
+  }
+
+  .music .music-desktop {
+    display: none;               /* 手機上藏起電腦版的播放器 */
+  }
+
+  .music-mobile {
+    display: block;
   }
 
   .works {

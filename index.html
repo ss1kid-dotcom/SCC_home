@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sz-Chi, Chen</title>
-    <link rel="stylesheet" href="style.css?v=11" />
+    <link rel="stylesheet" href="style.css?v=13" />
   </head>
   <body>
     <!-- 頁首：標題＋選單 -->
@@ -33,12 +33,17 @@
 
       <!-- 音樂：SoundCloud 播放器 -->
       <section class="music">
-        <iframe
+        <!-- 電腦版：橫條播放器 -->
+        <iframe class="music-desktop"
           title="SoundCloud 播放器：Baby Song (Cover)"
           height="166"
           allow="autoplay; encrypted-media"
           src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F149607318&amp;color=%23111111&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"
         ></iframe>
+        <!-- 手機版：大封面播放器 -->
+        <div class="music-mobile">
+          <iframe width="100%" height="300" scrolling="no" frameborder="no" loading="lazy" title="SoundCloud 播放器：Baby Song (Cover)" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A149607318&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/sz-chi-chen" title="Sz-Chi Chen" target="_blank" style="color: #cccccc; text-decoration: none;">Sz-Chi Chen</a> · <a href="https://soundcloud.com/sz-chi-chen/baby-song-cover" title="Baby Song (Cover)" target="_blank" style="color: #cccccc; text-decoration: none;">Baby Song (Cover)</a></div>
+        </div>
       </section>
 
       <!-- 作品區：每個 article 是一件作品（影片＋介紹） -->
