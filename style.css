@@ -275,7 +275,8 @@ a:focus-visible {
   margin: 64px 0 -16px;
 }
 
-#robot canvas {
+#robot canvas,
+#building canvas {
   display: block;
   max-width: 100%;          /* 手機上縮小，不超出畫面 */
   height: auto !important;  /* 縮小時保持正方形 */
