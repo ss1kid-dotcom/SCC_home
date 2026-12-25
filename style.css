@@ -1,9 +1,9 @@
 /* ===== 常用數值：想微調整體感覺，先改這裡 ===== */
 :root {
-  --side: clamp(20px, 4vw, 64px);  /* 左右留白，會隨螢幕寬度伸縮 */
-  --text: #111111;                 /* 文字顏色 */
-  --button: #6b6b6b;               /* 選單按鈕顏色 */
-  --button-hover: #111111;         /* 滑鼠移到按鈕上的顏色 */
+  --side: clamp(20px, 4vw, 64px); /* 左右留白，會隨螢幕寬度伸縮 */
+  --text: #111111; /* 文字顏色 */
+  --button: #6b6b6b; /* 選單按鈕顏色 */
+  --button-hover: #111111; /* 滑鼠移到按鈕上的顏色 */
 }
 
 /* ===== 基本設定 ===== */
@@ -28,9 +28,9 @@ a:focus-visible {
 /* ===== 頁首 ===== */
 .header {
   display: flex;
-  justify-content: space-between;  /* 標題靠左、選單靠右 */
+  justify-content: space-between; /* 標題靠左、選單靠右 */
   align-items: flex-end;
-  min-height: 260px;               /* 上方留白的高度 */
+  min-height: 260px; /* 上方留白的高度 */
   padding: 32px var(--side);
 }
 
@@ -65,7 +65,7 @@ a:focus-visible {
 .photo {
   display: block;
   width: 100%;
-  height: auto;                    /* 高度自動，照片不會變形 */
+  height: auto; /* 高度自動，照片不會變形 */
 }
 
 /* ===== 音樂播放器 ===== */
@@ -84,7 +84,7 @@ a:focus-visible {
 /* ===== 作品區 ===== */
 .works {
   display: grid;
-  grid-template-columns: 1fr 1fr;  /* 兩欄一樣寬 */
+  grid-template-columns: 1fr 1fr; /* 兩欄一樣寬 */
   gap: 64px var(--side);
   max-width: 1440px;
   margin: 0 auto;
@@ -98,12 +98,12 @@ a:focus-visible {
 .work video {
   display: block;
   width: 100%;
-  aspect-ratio: 640 / 352;         /* 影片原本的比例 */
+  aspect-ratio: 640 / 352; /* 影片原本的比例 */
   background: #000000;
 }
 
 .intro {
-  max-width: 36em;                 /* 一行不要太長，比較好讀 */
+  max-width: 36em; /* 一行不要太長，比較好讀 */
   margin-top: 24px;
 }
 
@@ -122,7 +122,7 @@ a:focus-visible {
 }
 
 .menu a[aria-current="page"] {
-  background: var(--button-hover);  /* 目前所在的頁面，按鈕是黑色 */
+  background: var(--button-hover); /* 目前所在的頁面，按鈕是黑色 */
 }
 
 .page {
@@ -162,7 +162,7 @@ a:focus-visible {
 }
 
 .gallery .wide {
-  grid-column: 1 / -1;             /* 橫跨兩欄 */
+  grid-column: 1 / -1; /* 橫跨兩欄 */
 }
 
 .gallery .intro {
@@ -180,7 +180,7 @@ a:focus-visible {
 
 .mail {
   color: var(--text);
-  font-size: 16px;                 /* 和內文一樣大，想調整就改這個數字 */
+  font-size: 16px; /* 和內文一樣大，想調整就改這個數字 */
   text-underline-offset: 0.25em;
   transition: opacity 0.3s ease-in-out;
 }
@@ -260,4 +260,23 @@ a:focus-visible {
   .page {
     padding-block: 16px 56px;
   }
+}
+
+#sketch {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* ===== Works：p5.js 機器人 ===== */
+.gallery .robot-title {
+  margin: 64px 0 -16px;
+}
+
+#robot canvas {
+  display: block;
+  max-width: 100%;          /* 手機上縮小，不超出畫面 */
+  height: auto !important;  /* 縮小時保持正方形 */
 }

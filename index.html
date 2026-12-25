@@ -1,72 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sz-Chi, Chen</title>
-    <link rel="stylesheet" href="style.css?v=5">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css?v=5" />
+  </head>
+  <body>
     <!-- 頁首：標題＋選單 -->
     <header class="header">
-        <h1>Shall I...?</h1>
-        <nav class="menu">
-            <a href="about.html">About</a>
-            <a href="works.html">Works</a>
-            <a href="contact.html">Contact</a>
-        </nav>
+      <h1>Shall I...?</h1>
+      <nav class="menu">
+        <a href="about.html">About</a>
+        <a href="works.html">Works</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </header>
 
     <main>
-        <!-- 主照片 -->
-        <img class="photo" src="images/windows.JPG" alt="陰天下的公寓大樓與窗戶" width="2489" height="1400">
+      <!-- 主照片 -->
+      <img
+        class="photo"
+        src="images/windows.JPG"
+        alt="陰天下的公寓大樓與窗戶"
+        width="2489"
+        height="1400"
+      />
 
-        <!-- 音樂：SoundCloud 播放器 -->
-        <section class="music">
-            <iframe title="SoundCloud 播放器：Baby Song (Cover)" height="166" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F149607318&amp;color=%23111111&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"></iframe>
-        </section>
+      <!-- 期末作業：彈跳球 -->
+      <div id="sketch"></div>
 
-        <!-- 作品區：每個 article 是一件作品（影片＋介紹） -->
-        <section class="works">
+      <!-- 音樂：SoundCloud 播放器 -->
+      <section class="music">
+        <iframe
+          title="SoundCloud 播放器：Baby Song (Cover)"
+          height="166"
+          allow="autoplay; encrypted-media"
+          src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F149607318&amp;color=%23111111&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"
+        ></iframe>
+      </section>
 
-            <article class="work">
-                <video controls preload="metadata" aria-label="Li 2019">
-                    <source src="videos/Li%202019.MP4" type="video/mp4">
-                </video>
-                <div class="intro">
-                    <p class="plus">+</p>
-                    <p>前段使用電腦的軟體內建音源-弦樂樂器的音色開始鋪陳，營造一種「欲言又止」的感覺。試圖將創作者自身「沒有家」而四處漂泊的處境與感受，透過弦樂的擦弦，表達類似啜泣的哭聲的哀傷之情。</p>
-                    <p>中段鋼琴進來，是在無助之中嘗試「禱告」的象徵。禱告作為創作者轉化自身痛苦的方式，欲言又止的哀傷，開始有被容納的地方。</p>
-                    <p>後段透過與前中段不同的和弦的使用，塑造轉折的變化。靈感來自禱告帶來的平靜，以及不願放棄的一絲盼望。</p>
-                    <p>弦樂將音場展開，帶我們前往遼闊的想望。</p>
-                </div>
-            </article>
+      <!-- 作品區：每個 article 是一件作品（影片＋介紹） -->
+      <section class="works">
+        <article class="work">
+          <video controls preload="metadata" aria-label="Li 2019">
+            <source src="videos/Li%202019.MP4" type="video/mp4" />
+          </video>
+          <div class="intro">
+            <p class="plus">+</p>
+            <p>
+              前段使用電腦的軟體內建音源-弦樂樂器的音色開始鋪陳，營造一種「欲言又止」的感覺。試圖將創作者自身「沒有家」而四處漂泊的處境與感受，透過弦樂的擦弦，表達類似啜泣的哭聲的哀傷之情。
+            </p>
+            <p>
+              中段鋼琴進來，是在無助之中嘗試「禱告」的象徵。禱告作為創作者轉化自身痛苦的方式，欲言又止的哀傷，開始有被容納的地方。
+            </p>
+            <p>
+              後段透過與前中段不同的和弦的使用，塑造轉折的變化。靈感來自禱告帶來的平靜，以及不願放棄的一絲盼望。
+            </p>
+            <p>弦樂將音場展開，帶我們前往遼闊的想望。</p>
+          </div>
+        </article>
 
-            <article class="work">
-                <video controls preload="metadata" aria-label="Thanks">
-                    <source src="videos/Thanks.MP4" type="video/mp4">
-                </video>
-                <div class="intro">
-                    <p class="plus">+</p>
-                    <p>致 張家焌老師的作品。</p>
-                    <p>開頭以電影般的質地，人聲合唱，展開這個作品。之後，如同幕簾般掀開主題，由管樂與弦樂的對話構成旋律，背景有豎琴柔和的線條編織襯底。以此形容「天開了，太陽光進來」的畫面。中段電子鼓加入，給予樂曲鮮明的節奏感，建構出輕快的感覺。訴說著感謝的心情。</p>
-                </div>
-            </article>
-
-        </section>
+        <article class="work">
+          <video controls preload="metadata" aria-label="Thanks">
+            <source src="videos/Thanks.MP4" type="video/mp4" />
+          </video>
+          <div class="intro">
+            <p class="plus">+</p>
+            <p>致 張家焌老師的作品。</p>
+            <p>
+              開頭以電影般的質地，人聲合唱，展開這個作品。之後，如同幕簾般掀開主題，由管樂與弦樂的對話構成旋律，背景有豎琴柔和的線條編織襯底。以此形容「天開了，太陽光進來」的畫面。中段電子鼓加入，給予樂曲鮮明的節奏感，建構出輕快的感覺。訴說著感謝的心情。
+            </p>
+          </div>
+        </article>
+      </section>
     </main>
 
     <!-- 頁尾：版權＋社群連結 -->
     <footer class="footer">
-        <p>Copyright © Sz-Chi, Chen, 2026</p>
-        <div class="social">
-            <a href="https://www.youtube.com/@ss1kid" target="_blank" rel="noopener"><img src="images/youtube.png" alt="YouTube" width="32" height="32"></a>
-            <a href="mailto:ss1kid@gmail.com"><img src="images/mail.png" alt="E-mail" width="32" height="32"></a>
-            <a href="https://www.facebook.com/Arshu.SzChiChen/" target="_blank" rel="noopener"><img src="images/facebook.png" alt="Facebook" width="32" height="32"></a>
-            <a href="https://soundcloud.com/sz-chi-chen" target="_blank" rel="noopener"><img src="images/soundcloud.png" alt="SoundCloud" width="32" height="32"></a>
-        </div>
+      <p>Copyright © Sz-Chi, Chen, 2026</p>
+      <div class="social">
+        <a href="https://www.youtube.com/@ss1kid" target="_blank" rel="noopener"
+          ><img src="images/youtube.png" alt="YouTube" width="32" height="32"
+        /></a>
+        <a href="mailto:ss1kid@gmail.com"
+          ><img src="images/mail.png" alt="E-mail" width="32" height="32"
+        /></a>
+        <a
+          href="https://www.facebook.com/Arshu.SzChiChen/"
+          target="_blank"
+          rel="noopener"
+          ><img src="images/facebook.png" alt="Facebook" width="32" height="32"
+        /></a>
+        <a
+          href="https://soundcloud.com/sz-chi-chen"
+          target="_blank"
+          rel="noopener"
+          ><img
+            src="images/soundcloud.png"
+            alt="SoundCloud"
+            width="32"
+            height="32"
+        /></a>
+      </div>
     </footer>
 
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.min.js"></script>
+    <script src="sketch.js"></script>
+  </body>
 </html>
