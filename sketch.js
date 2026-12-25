@@ -6,7 +6,7 @@ function setup() {
   let canvas = createCanvas(windowWidth, windowHeight);
   canvas.parent("sketch");
 
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 6; i++) {
     balls.push(makeBall(random(40, width - 40), random(40, 200)));
   }
 }
@@ -51,7 +51,7 @@ function mousePressed() {
     b.speedY = random(-11, -5);
   }
   balls.push(makeBall(mouseX, mouseY));
-  if (balls.length > 40) {
+  if (balls.length > 20) {
     balls.shift();
   }
 }
