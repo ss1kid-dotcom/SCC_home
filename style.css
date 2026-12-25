@@ -206,6 +206,40 @@ a:focus-visible {
   margin: 8px 0 24px;
 }
 
+/* Links：喜歡的網站列表 */
+.links p {
+  margin: 0 0 24px;
+}
+
+.sites {
+  max-width: 40em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #eeeeee;
+}
+
+.sites a {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eeeeee;
+  color: var(--text);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.sites a::after {
+  content: "↗";                    /* 小箭頭：表示會開新分頁 */
+  color: var(--button);
+}
+
+.sites a:hover {
+  opacity: 0.5;
+}
+
 /* Contact */
 .contact {
   min-height: 420px;
