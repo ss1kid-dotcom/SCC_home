@@ -154,6 +154,43 @@ a:focus-visible {
   margin-top: 0;
 }
 
+/* About：合作經驗，在個人介紹下面 */
+.collab {
+  grid-column: 1 / -1;             /* 橫跨整個頁面寬度 */
+  max-width: 56em;
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid #dddddd;
+}
+
+.collab h2 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  line-height: 1.4;
+}
+
+.credits {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.credits li {
+  display: grid;
+  grid-template-columns: 4em minmax(0, 3fr) minmax(0, 2fr);  /* 年份、作品、職稱 */
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.credits li:first-child {
+  padding-top: 0;
+}
+
+.credits .year {
+  color: var(--button);
+}
+
 /* Works：一張大照片，下面兩張並排 */
 .gallery {
   display: grid;
